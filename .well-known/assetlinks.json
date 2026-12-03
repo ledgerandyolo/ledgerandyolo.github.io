@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ledgerandyolo.twa",
+        "sha256_cert_fingerprints": ["EB:FB:A1:3E:DE:5D:B9:D8:43:78:65:6A:CA:F2:41:1E:4E:FC:16:62:DE:D1:F2:C2:32:C0:71:91:B8:F5:02:93"]
+      }
+    }]
